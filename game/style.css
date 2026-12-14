@@ -938,6 +938,44 @@ button:focus-visible, .seek:focus-visible, input:focus-visible { outline: 4px so
   height: 24px;
 }
 
+/* ---------- Mobile: the game owns the whole viewport ---------- */
+html.is-mobile,
+html.is-mobile body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #000;
+}
+html.is-mobile body::after { display: none; }
+html.is-mobile .viewport {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+html.is-mobile .layout {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+html.is-mobile .intro { display: none !important; }
+html.is-mobile .stage {
+  border-radius: 0;
+  box-shadow: none;
+  background: #000;
+}
+/* Phones whose screen is not the stage's 1080×2340 shape (tablets, landscape)
+   keep the framed look instead of floating hard edges on black. */
+html.is-mobile.is-framed .stage {
+  border-radius: 64px;
+  background: #100a1e;
+  box-shadow:
+    0 40px 120px rgba(0, 0, 0, .8),
+    0 0 0 2px rgba(170, 130, 255, .12),
+    0 0 100px rgba(110, 60, 200, .28);
+}
+
 /* ---------- Narrow screens: stack the game above the intro ---------- */
 html.is-stacked,
 html.is-stacked body {

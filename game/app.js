@@ -13,12 +13,39 @@
 
   /* ---------- Stage fit ---------- */
   const layout = document.getElementById('layout');
+  const coarsePointer = window.matchMedia('(pointer: coarse)');
 
   function fitStage() {
-    const vw = document.documentElement.clientWidth || window.innerWidth;
-    const vh = window.innerHeight;
-    const stacked = vw <= 760;
-    document.documentElement.classList.toggle('is-stacked', stacked);
+    const root = document.documentElement;
+    const vw = root.clientWidth || window.innerWidth;
+    const vh = root.clientHeight || window.innerHeight;
+    // Phones and tablets get the game alone, edge to edge. Narrow desktop
+    // windows keep the stacked layout with the intro panel below.
+    const isMobile = coarsePointer.matches || vw <= 600;
+    const stacked = !isMobile && vw <= 760;
+    root.classList.toggle('is-mobile', isMobile);
+    root.classList.toggle('is-stacked', stacked);
+
+    if (isMobile) {
+      const fit = Math.min(vw / 1080, vh / 2340);
+      const cover = Math.max(vw / 1080, vh / 2340);
+      // Most phones are almost exactly the stage's 1080×2340 shape: fill the
+      // screen edge to edge and crop the few leftover background pixels.
+      // Screens that are far from that shape (tablets, landscape) letterbox.
+      const cropX = 1080 * cover - vw;
+      const cropY = 2340 * cover - vh;
+      const s = Math.max(0.05, Math.min(1, cropX <= 24 && cropY <= 24 ? cover : fit));
+
+      layout.style.setProperty('--s', s);
+      layout.style.setProperty('--gap', '0px');
+      layout.style.setProperty('--panel-w', '0px');
+      layout.style.setProperty('--pad', '0px');
+      // When the phone screen is not the same shape as the stage (tablet,
+      // landscape) the leftover space is letterboxed, so keep the framed look.
+      root.classList.toggle('is-framed', 1080 * s < vw - 1 || 2340 * s < vh - 1);
+      return;
+    }
+    root.classList.remove('is-framed');
 
     if (stacked) {
       const pad = 18;
@@ -50,6 +77,9 @@
   fitStage();
   window.addEventListener('resize', fitStage);
   window.addEventListener('orientationchange', fitStage);
+  if (coarsePointer.addEventListener) {
+    coarsePointer.addEventListener('change', fitStage);
+  }
 
   /* ---------- Random room ---------- */
   const ROOMS = [
@@ -688,6 +718,9 @@
   });
 
   stage.addEventListener('pointerdown', (e) => {
+    // On phones the game is full screen: tapping the room must not pop the
+    // on-screen keyboard over it. Chat is typed on a PC keyboard.
+    if (coarsePointer.matches) return;
     if (e.target.closest('button, input, .chat, .seek')) return;
     input.focus({ preventScroll: true });
   });
