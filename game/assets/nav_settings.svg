@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Item">
+<foreignObject x="-16" y="-16" width="160" height="160"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(8px);clip-path:url(#bgblur_0_0_206_clip_path);height:100%;width:100%"></div></foreignObject><g id="Background" filter="url(#filter0_i_0_206)" data-figma-bg-blur-radius="16">
+<circle cx="64" cy="64" r="64" fill="black" fill-opacity="0.5"/>
+<circle cx="64" cy="64" r="62.5" stroke-width="3" stroke-linejoin="bevel" stroke="#B5B5FF" stroke-opacity="0.3"/>
+</g>
+<path id="Vector" d="M87.0395 48.9519C86.4985 49.7296 86.4813 50.7501 86.9332 51.5828C87.7856 53.1538 88.4813 54.8222 88.9993 56.5671C89.2689 57.4753 90.0026 58.1849 90.935 58.3523L96 59.2616V68.7431L90.9337 69.6525C90.0014 69.8198 89.2678 70.5292 88.998 71.4372C88.4798 73.1817 87.784 74.8497 86.9315 76.4204C86.4795 77.2531 86.4965 78.2738 87.0376 79.0516L89.9779 83.2779L83.2735 89.9823L79.0459 87.0409C78.2682 86.4998 77.2478 86.4826 76.4151 86.9343C74.8453 87.7859 73.1783 88.481 71.435 88.9987C70.5269 89.2684 69.8175 90.002 69.6501 90.9344L68.7407 96H59.2593L58.3499 90.9344C58.1825 90.002 57.473 89.2684 56.565 88.9987C54.8209 88.4807 53.1532 87.7853 51.5828 86.9332C50.7501 86.4814 49.7296 86.4985 48.9519 87.0395L44.7251 89.9802L38.0207 83.2758L40.9611 79.0493C41.5022 78.2716 41.5193 77.251 41.0674 76.4183C40.2154 74.8483 39.5199 73.1809 39.002 71.4372C38.7322 70.5292 37.9986 69.8198 37.0663 69.6525L32 68.7431L32 59.2616L37.065 58.3523C37.9974 58.1849 38.7311 57.4753 39.0007 56.5671C39.5185 54.823 40.2138 53.1553 41.0657 51.5848C41.5174 50.7522 41.5002 49.7318 40.9592 48.9542L38.0187 44.7275L44.7231 38.023L48.9485 40.9624C49.7262 41.5035 50.7469 41.5205 51.5796 41.0686C53.1509 40.2157 54.8197 39.5196 56.565 39.0013C57.473 38.7316 58.1825 37.998 58.3499 37.0657L59.2593 32H68.7407L69.6501 37.0657C69.8175 37.998 70.527 38.7316 71.435 39.0013C73.1795 39.5194 74.8476 40.2151 76.4183 41.0674C77.251 41.5193 78.2716 41.5022 79.0493 40.9611L83.2756 38.0209L89.98 44.7253L87.0395 48.9519ZM64 77.037C56.7998 77.037 50.963 71.2002 50.963 64C50.963 56.7998 56.7998 50.963 64 50.963C71.2002 50.963 77.037 56.7998 77.037 64C77.037 71.2002 71.2002 77.037 64 77.037Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_radial_0_206)" fill-opacity="0.9"/>
+</g>
+<defs>
+<filter id="filter0_i_0_206" x="-16" y="-16" width="160" height="160" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-3" dy="3"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_206"/>
+</filter>
+<clipPath id="bgblur_0_0_206_clip_path" transform="translate(16 16)"><circle cx="64" cy="64" r="64"/>
+</clipPath><radialGradient id="paint0_radial_0_206" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 37.1245) rotate(90) scale(106.25 77.2727)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#97C9FC"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,16 @@
+# Тяжёлые локальные исходники и превью — не часть опубликованного сайта
+game/assets/source/
+.preview/
+
+# Черновики дизайна, не относящиеся к прототипу игры
+bonus-components.html
+bonus-window-check.png
+bonus-window.html
+bonus-window.svg
+figma-daily-bonus-spec.md
+figma-ui-kit-vertical-screen.md
+
+# Служебные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+*.log

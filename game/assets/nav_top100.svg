@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Item">
+<foreignObject x="-16" y="-16" width="160" height="160"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(8px);clip-path:url(#bgblur_0_0_177_clip_path);height:100%;width:100%"></div></foreignObject><g id="Background" filter="url(#filter0_i_0_177)" data-figma-bg-blur-radius="16">
+<circle cx="64" cy="64" r="64" fill="black" fill-opacity="0.5"/>
+<circle cx="64" cy="64" r="62.5" stroke-width="3" stroke-linejoin="bevel" stroke="#B5B5FF" stroke-opacity="0.3"/>
+</g>
+<g id="Icon">
+<path d="M29.4396 53.76L47.0396 62.2933L64.6396 38.4L82.2396 62.2933L99.8396 53.76L89.5371 89.6H39.742L29.4396 53.76Z" fill="url(#paint0_radial_0_177)" fill-opacity="0.9"/>
+<mask id="stroke0_0_177" maskUnits="userSpaceOnUse" x="27.4396" y="36.4" width="75" height="56" fill="black">
+<rect fill="white" x="27.4396" y="36.4" width="75" height="56"/>
+<path d="M29.4396 53.76L47.0396 62.2933L64.6396 38.4L82.2396 62.2933L99.8396 53.76L89.5371 89.6H39.742L29.4396 53.76Z"/>
+</mask>
+<path d="M29.4396 53.76L39.742 89.6H89.5371L99.8396 53.76L82.2396 62.2933L64.6396 38.4L47.0396 62.2933L29.4396 53.76Z" stroke-width="4" stroke-linejoin="round" stroke="#1E1A34" stroke-opacity="0.3" mask="url(#stroke0_0_177)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_177" x="-16" y="-16" width="160" height="160" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-3" dy="3"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_177"/>
+</filter>
+<clipPath id="bgblur_0_0_177_clip_path" transform="translate(16 16)"><circle cx="64" cy="64" r="64"/>
+</clipPath><radialGradient id="paint0_radial_0_177" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64.6396 42.4996) rotate(90) scale(85 85)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#C397FC"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Chat send">
+<g id="Ellipse 2">
+<circle cx="60" cy="60" r="60" fill="#7448F9"/>
+<circle cx="60" cy="60" r="60" fill="url(#paint0_linear_0_166)"/>
+<circle cx="60" cy="60" r="57.6" stroke-width="4.8" stroke="url(#paint1_linear_0_166)"/>
+</g>
+<path id="Polygon 1" d="M87 63.9254C89.6667 62.3858 89.6667 58.5368 87 56.9972L50.7181 36.0498C47.3804 34.1227 43.516 37.5666 45.0474 41.1033L51.8975 56.9228L69.5677 59.4715C70.7107 59.6364 70.7107 61.2861 69.5677 61.451L51.8975 63.9997L45.0474 79.8192C43.516 83.3559 47.3804 86.7998 50.7181 84.8727L87 63.9254Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_166" x1="17.7273" y1="17.7273" x2="102.273" y2="102.273" gradientUnits="userSpaceOnUse">
+<stop stop-color="#AEFF7B"/>
+<stop offset="0.5" stop-color="#32C850"/>
+<stop offset="1" stop-color="#00DC19"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_166" x1="0" y1="0" x2="144.85" y2="59.2566" gradientUnits="userSpaceOnUse">
+<stop stop-color="#AEFF7B"/>
+<stop offset="0.5" stop-color="#32C850"/>
+<stop offset="1" stop-color="#00DC19"/>
+</linearGradient>
+</defs>
+</svg>

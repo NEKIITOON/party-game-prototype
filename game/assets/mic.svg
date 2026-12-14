@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Chat mic">
+<g id="Ellipse 2">
+<circle cx="60" cy="60" r="60" fill="#7448F9"/>
+<circle cx="60" cy="60" r="60" fill="url(#paint0_linear_0_157)"/>
+<circle cx="60" cy="60" r="57.6" stroke-width="4.8" stroke="url(#paint1_linear_0_157)"/>
+</g>
+<g id="mic icon">
+<path d="M49.9609 40.8804C49.9609 35.3575 54.4381 30.8804 59.9609 30.8804H61.9609C67.4838 30.8804 71.9609 35.3575 71.9609 40.8804V58.8804C71.9609 64.4032 67.4838 68.8804 61.9609 68.8804H59.9609C54.4381 68.8804 49.9609 64.4032 49.9609 58.8804V40.8804Z" fill="white"/>
+<path d="M45 57C45 53.1309 39 53.1309 39 57C39 68.3538 46.8083 78.2807 58 79.7992V83.8804H54C51.7909 83.8804 50 85.6712 50 87.8804V88.8804C50 89.4327 50.4477 89.8804 51 89.8804H71C71.5523 89.8804 72 89.4327 72 88.8804V87.8804C72 85.6712 70.2091 83.8804 68 83.8804H64V79.7992C75.1917 78.2807 83 68.3538 83 57C83 53.1309 77 53.1309 77 57C77 66.0661 70.4977 74 61 74C51.5023 74 45 66.0661 45 57Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_157" x1="17.7273" y1="17.7273" x2="102.273" y2="102.273" gradientUnits="userSpaceOnUse">
+<stop stop-color="#55BEEE"/>
+<stop offset="0.5" stop-color="#7448F9"/>
+<stop offset="1" stop-color="#C056EB"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_157" x1="0" y1="0" x2="144.85" y2="59.2566" gradientUnits="userSpaceOnUse">
+<stop stop-color="#55BEEE"/>
+<stop offset="0.5" stop-color="#7448F9"/>
+<stop offset="1" stop-color="#C056EB"/>
+</linearGradient>
+</defs>
+</svg>

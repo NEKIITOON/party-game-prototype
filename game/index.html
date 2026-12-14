@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Пятница бар — прототип</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="viewport">
+    <div class="layout" id="layout">
+      <div class="stage-slot" id="stageSlot">
+        <main class="stage" id="stage" aria-label="Игровой экран «Пятница бар»">
+
+          <img class="bg" src="assets/bg.jpg" alt="" draggable="false">
+
+          <div class="bottom-shade" aria-hidden="true"></div>
+
+          <div class="rays" aria-hidden="true">
+            <img class="ray ray-1" src="assets/rays1.svg" alt="">
+            <img class="ray ray-2" src="assets/rays2.svg" alt="">
+          </div>
+
+          <h1 class="title" id="roomTitle" aria-label="Неоновая столица">
+            <span>Неоновая</span>
+            <span>столица</span>
+          </h1>
+
+          <button class="exit-btn" type="button" aria-label="Выход">
+            <img src="assets/chevron.svg" alt="">
+            <span>Выход</span>
+          </button>
+
+          <div class="coin-counter" aria-label="Монеты: 4000">
+            <span class="coin-value" id="coinValue">4000</span>
+            <img class="coin-icon" src="assets/coin2.png" alt="">
+          </div>
+
+          <section class="player" aria-label="Музыкальный плеер">
+            <div class="player-outline" aria-hidden="true"></div>
+            <div class="player-inner" aria-hidden="true"></div>
+
+            <div class="cover" aria-hidden="true">
+              <img id="coverArt" src="assets/cover.png" alt="">
+            </div>
+
+            <button class="react react-dislike" type="button" aria-label="Не нравится">
+              <span class="react-emoji">👎</span>
+              <span class="count" id="dislikeCount">00</span>
+            </button>
+
+            <div class="meta">
+              <div class="artist" id="artistName">MIRA VEGA</div>
+              <div class="track" id="trackName">Neon Rain</div>
+            </div>
+
+            <button class="react react-like" type="button" aria-label="Нравится">
+              <span class="react-emoji">👍</span>
+              <span class="count" id="likeCount">00</span>
+            </button>
+
+            <button class="react react-fire" type="button" aria-label="Огонь">
+              <span class="react-emoji">🔥</span>
+              <span class="count" id="fireCount">00</span>
+            </button>
+
+            <div class="progress" id="progress">
+              <div class="bar-track" id="barTrack" aria-hidden="true"></div>
+              <div class="bar-fill" id="barFill" aria-hidden="true"></div>
+              <div class="bar-knob" id="barKnob" aria-hidden="true"><img src="assets/knob.svg" alt=""></div>
+              <div class="remaining" id="remaining">-3:02</div>
+              <div class="seek" id="seek" role="slider" aria-label="Позиция трека" aria-valuemin="0" aria-valuemax="182" aria-valuenow="0" tabindex="0"></div>
+            </div>
+          </section>
+
+          <button class="dj-name" type="button" id="audioToggle" aria-label="Включить музыку" aria-pressed="false" title="Включить музыку">DJ Оксана</button>
+
+          <button class="dj" type="button" id="djSeat" aria-label="DJ Оксана" disabled>
+            <img class="dj-img" id="djAvatar" src="assets/dj.png" alt="">
+          </button>
+
+          <button class="dj-off" type="button" id="djOff" aria-label="Убрать DJ">
+            <img src="assets/close.svg" alt="">
+          </button>
+
+          <div class="dancers" id="dancers" aria-hidden="true">
+            <div class="dancer" data-dancer="0">
+              <div class="shadow"><img src="assets/shadow.svg" alt=""></div>
+              <img class="body" src="assets/avatar-1.png" alt="" draggable="false">
+            </div>
+            <div class="dancer" data-dancer="1">
+              <div class="shadow"><img src="assets/shadow.svg" alt=""></div>
+              <img class="body" src="assets/avatar-2.png" alt="" draggable="false">
+            </div>
+            <div class="dancer" data-dancer="2">
+              <div class="shadow"><img src="assets/shadow.svg" alt=""></div>
+              <img class="body" src="assets/avatar-3.png" alt="" draggable="false">
+            </div>
+            <div class="dancer" data-dancer="3">
+              <div class="shadow"><img src="assets/shadow.svg" alt=""></div>
+              <img class="body" src="assets/avatar-4.png" alt="" draggable="false">
+            </div>
+          </div>
+
+          <div class="chat" id="chat" role="log" aria-label="Чат"></div>
+
+          <nav class="side-nav" aria-label="Меню">
+            <button class="nav-item" type="button" aria-label="Топ-100"><img src="assets/nav_top100.svg" alt=""></button>
+            <button class="nav-item" type="button" aria-label="Буст"><img src="assets/nav_boost.svg" alt=""></button>
+            <button class="nav-item" type="button" aria-label="Реакции"><img src="assets/nav_reactions.svg" alt=""></button>
+            <button class="nav-item" type="button" aria-label="Настройки"><img src="assets/nav_settings.svg" alt=""></button>
+          </nav>
+
+          <div class="bottombar">
+            <button class="round-btn mic-btn" type="button" aria-label="Голосовое сообщение">
+              <img src="assets/mic.svg" alt="">
+            </button>
+            <div class="input-wrap">
+              <input id="chatInput" type="text" placeholder="Написать в чат" autocomplete="off" spellcheck="false" maxlength="160" aria-label="Написать в чат" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="mentionPop" aria-expanded="false">
+              <span class="emoji-btn" aria-hidden="true"><img src="assets/emoji.svg" alt=""></span>
+            </div>
+            <button class="round-btn send-btn" type="button" aria-label="Отправить сообщение">
+              <img src="assets/send.svg" alt="">
+            </button>
+          </div>
+
+          <div class="mention-pop" id="mentionPop" role="listbox" aria-label="Отметить игрока"></div>
+
+        </main>
+      </div>
+
+      <aside class="intro" aria-labelledby="introTitle">
+        <h2 class="intro-title" id="introTitle">Готовы устроить<br>вечеринку?</h2>
+        <p class="intro-text">Этот прототип не является полной рабочей версией игры. Это имитация, создающая ощущения игрового процесса. Тут можно насладиться визуалом, писать что-нибудь в чат и даже отмечать других игроков в чате с помощью символа @.</p>
+        <p class="intro-text">При каждом входе в игру или обновлении страницы фон выбирается случайно, всего фонов 5. А нажатие на имя диджея включит музыкальный трек ;)</p>
+        <a class="figma-btn" href="https://www.figma.com" target="_blank" rel="noopener noreferrer">
+          <img class="figma-logo" src="assets/figma.svg" alt="">
+          <span>Смотреть в Figma</span>
+        </a>
+      </aside>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
